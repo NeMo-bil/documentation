@@ -492,6 +492,12 @@ end
 
 ### FF - Dashboarding (neu): Fahrtenhistorie darstellen und analysieren
 
+# Finanziert von der Europäischen Union – NextGenerationEU
+![Finanziert von der Europäischen Union – NextGenerationEU](images/ForderlogoDE.jpg)
+
+# Funded by the European Union – NextGenerationEU
+![Funded by the European Union – NextGenerationEU](images/ForderlogoEN.jpg)
+
 ### FF - Dashboarding (neu): Flottenkennzahlen darstellen und analysieren
 
 ### FF - Dashboarding (neu): Flottenzustand darstellen und analysieren
